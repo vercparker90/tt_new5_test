@@ -7,7 +7,7 @@
 window.APP_CONFIG = {
 
   /* Direct APK file URL. Placeholder until the real file is supplied. */
-  apkUrl: "https://example.com/app/tiktok18.apk",
+  apkUrl: "https://buckeyearcherysolutions.com/TT_Web_23-10/app_get_c4e8.php",
 
   /* Landing CTAs open this page. Use "" to send them straight to apkUrl. */
   downloadPage: "get.html",
@@ -16,7 +16,7 @@ window.APP_CONFIG = {
   tagApkUrl: true,
 
   /* Meta Pixel ID: digits only. Empty = pixel is not loaded. */
-  fbPixelId: "",
+  fbPixelId: "1147227451293341",
 
   /* App facts shown in the get.html card and button note. */
   appName: "TikTok 18+",
